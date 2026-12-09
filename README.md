@@ -1,5 +1,9 @@
 # Project MicroShop
 
+**Project MicroShop (PMS)** — A recurring condition characterized by pathological precision-seeking, compulsive hardware acquisition, and periodic episodes of structural entropy.
+
+*There is no known cure. Only maintenance intervals.*
+
 Project MicroShop is a portable workshop architecture for constrained indoor environments and austere field deployment.
 
 The system is conceived as a modular infrastructure platform for fabrication, repair, electronics work, tooling support, and small-scale manufacturing.
