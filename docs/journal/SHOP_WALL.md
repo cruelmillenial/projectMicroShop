@@ -35,3 +35,17 @@ generated fabrication geometry
 The current auxiliary-spindle concept is an early test of this idea. The project should not prematurely declare a formal accessory API; repeated successful use across multiple payloads and machine accessories should be allowed to reveal which abstractions are actually durable.
 
 See: `cad/concepts/south_bend_9x36/compound_auxiliary_spindle/PREPARAMETRIC.md`
+
+---
+
+## Interoperability
+
+> “Interoperability should expand the available design space, not become another constraint upon it.”
+
+**Context:** Modular optical instruments and application-driven optical design. A shared interface is useful only when it increases practical options rather than dictating the design.
+
+## Structural Entropy
+
+> “The microshop has no finished state. Only periods of reduced structural entropy.”
+
+**Context:** Ongoing workshop development and the recurring cycle of building, rearranging, and adapting infrastructure.
