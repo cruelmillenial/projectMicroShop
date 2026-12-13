@@ -1,0 +1,33 @@
+{
+  "schema": "observatory/v1",
+  "cases": [
+    {
+      "id": "MS-ELC-001/M9",
+      "question": "Was activity visible on M9 during the last capture in the July 10 checkpoint?",
+      "source": "docs/electronics/igaging-spc/checkpoints/checkpoint-2026-07-10-reverse-engineering.md",
+      "next_check": "After bench recovery, validate the analyzer on a known signal, confirm the pin map and repeat a passive capture with the scope alongside it.",
+      "paths": [
+        {
+          "id": "D0",
+          "result": "not_seen",
+          "baseline": "seen",
+          "control": "unknown",
+          "depends_on": ["M9 identification", "analyzer channel map"]
+        },
+        {
+          "id": "scope",
+          "result": "missing",
+          "control": "unknown",
+          "depends_on": ["M9 identification", "J4 reference"]
+        }
+      ]
+    },
+    {
+      "id": "MS-MET-001/edge",
+      "question": "Would the proposed inspection setup reveal a known burr at the intended working distance?",
+      "source": "docs/thread-inits/MS-MET-001-inspection-station-optics.md",
+      "next_check": "Choose a reference edge with a documented defect and a clean comparison edge. Record the lighting, orientation and working distance for a blind comparison.",
+      "paths": []
+    }
+  ]
+}

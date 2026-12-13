@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 128" width="160" height="128">
+  <title>O_o — the Observatory turtle</title>
+  <desc>A jeweler’s loupe magnifies the turtle’s leftmost eye.</desc>
+  <g stroke="#102f36" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Shell and scutes -->
+    <path fill="#359779" d="M15 91C14 43 39 9 80 9s66 34 65 82Z"/>
+    <path fill="#77bf80" d="M56 14Q80 4 104 14l-6 17H62Z"/>
+    <path fill="none" d="M62 31 40 48 27 39m71-8 22 17 13-9"/>
+    <path fill="#f7ce72" d="M16 79Q80 68 144 79c13 1 14 16 0 17H16C2 95 3 80 16 79Z"/>
+    <path fill="#ffe6a4" d="M23 96q57 44 114 0Z"/>
+    <!-- Forefeet -->
+    <path fill="#a8d884" d="M56 94Q24 74 10 108q-4 15 20 11 20-4 26-25Zm48 0q32-20 46 14 4 15-20 11-20-4-26-25Z"/>
+    <path fill="none" stroke-width="3" d="m21 119 3-8m8 6 3-7m104 9-3-8m-8 6-3-7"/>
+    <!-- Face -->
+    <path fill="#bce48c" d="M33 70C33 40 54 24 82 24s49 16 49 46c0 23-21 34-49 34S33 93 33 70Z"/>
+    <path fill="#e8f4b2" stroke="none" d="M46 84Q83 66 122 84c-14 23-63 23-76 0Z"/>
+    <path d="M83 85h13" stroke-width="4"/>
+    <circle cx="108" cy="65" r="10" fill="#fffbee" stroke-width="4"/>
+    <circle cx="106" cy="65" r="5" fill="#102f36" stroke="none"/>
+    <!-- Loupe -->
+    <path fill="#287471" d="M40 32h14a29 29 0 0 1 0 58H40Z"/>
+    <circle cx="43" cy="61" r="32" fill="#ffbd52"/>
+    <circle cx="43" cy="61" r="24" fill="#f4fff6" stroke-width="3"/>
+    <circle cx="47" cy="62" r="15" fill="#102f36" stroke="none"/>
+    <circle cx="41" cy="55" r="5" fill="white" stroke="none"/>
+    <path d="M22 62q1-12 12-18" fill="none" stroke="#91dfda" stroke-width="4"/>
+  </g>
+</svg>
