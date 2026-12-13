@@ -1,4 +1,8 @@
-# Observatory of Unknown Unknowns
+<img align="right" width="112" src="../../observatory/turtle.svg" alt="O_o, a turtle peering through a jeweler’s loupe">
+
+# O_o · Observatory of Unknown Unknowns
+
+*One eye on the world. One eye on how we're looking at it.*
 
 > All monitoring systems make assumptions about the nature of failure. This project monitors those assumptions.
 

@@ -17,7 +17,7 @@ The metrology subdomain covers measurement, inspection, verification, and the su
 ## Active Work
 
 - `inspection-optics/` — modular optical inspection station development
-- [Observatory of Unknown Unknowns](../observatory/README.md) — review detection limits, missing observations and assumptions shared by instruments
+- [O_o · Observatory of Unknown Unknowns](../observatory/README.md) — review detection limits, missing observations and assumptions shared by instruments
 
 ## Related Subsystems
 

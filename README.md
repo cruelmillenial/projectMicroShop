@@ -14,7 +14,7 @@ The system is conceived as a modular infrastructure platform for fabrication, re
 
 **[Shop Wall](docs/journal/SHOP_WALL.md)** — Memorable project marginalia, accidental one-liners, and ideas worth preserving outside the formal engineering record.
 
-**[Observatory of Unknown Unknowns](docs/observatory/README.md)** — If something went wrong, how would we know? Check for missing evidence, shared assumptions and changes in what our instruments can detect.
+**[O_o · Observatory of Unknown Unknowns](docs/observatory/README.md)** — *One eye on the world. One eye on how we're looking at it.* Check for missing evidence, shared assumptions and changes in what our instruments can detect.
 
 **CAD & Builds** — Engineering artifacts and reusable design infrastructure live under [`cad/`](cad/), with formal project documentation under [`docs/`](docs/).
 

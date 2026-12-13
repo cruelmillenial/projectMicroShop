@@ -1,4 +1,10 @@
-# Observatory of Unknown Unknowns · portable auditor
+<img align="right" width="112" src="turtle.svg" alt="O_o, a turtle peering through a jeweler’s loupe">
+
+# O_o · Observatory of Unknown Unknowns
+
+*One eye on the world. One eye on how we're looking at it.*
+
+## Portable auditor
 
 Given a question and the ways someone tried to answer it, flag gaps in
 observation, shared dependencies and changes worth investigating. The auditor
