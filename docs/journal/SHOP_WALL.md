@@ -49,3 +49,9 @@ See: `cad/concepts/south_bend_9x36/compound_auxiliary_spindle/PREPARAMETRIC.md`
 > “The microshop has no finished state. Only periods of reduced structural entropy.”
 
 **Context:** Ongoing workshop development and the recurring cycle of building, rearranging, and adapting infrastructure.
+
+## Bureaucracy
+
+> “Bureaucracy earns its keep when it reduces the probability that competence must compensate for preventable failure.”
+
+**Context:** Administrative controls and standard work should reduce avoidable failures. Documentation and governance are useful insofar as they improve operational reliability, rather than imposing overhead for its own sake.
