@@ -49,6 +49,13 @@ Completion of these tasks does not automatically close their parent work package
 
 Historical details are retained, but these are not current obligations.
 
+## Related GitHub work orders
+
+- Cutter current-build closure: [#15](https://github.com/cruelmillenial/projectMicroShop/issues/15) (completed; future enhancements optional).
+- Engineer cart integration: [#16](https://github.com/cruelmillenial/projectMicroShop/issues/16) (open).
+- Current PM queue: [#17](https://github.com/cruelmillenial/projectMicroShop/issues/17) (open).
+- FreeCAD MCP initial setup: [#6](https://github.com/cruelmillenial/projectMicroShop/issues/6) (completed); ongoing CAD toolchain work: [#9](https://github.com/cruelmillenial/projectMicroShop/issues/9) (open).
+
 ## Documentation and review debt
 
 1. Cutter: reconstruct as-built record, photos and original design/DoD evidence when source threads are available; no need to reopen the current build for optional kick plates or pegboard arrangement.
